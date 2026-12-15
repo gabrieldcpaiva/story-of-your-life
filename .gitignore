@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+
+# test/coverage output
+coverage/
+
+# environment files with real values (keep .env.example committed)
+.env
+.env.local
+.env.*.local
+
+# local data and logs
+*.log
+npm-debug.log*
+.DS_Store
+*.tsbuildinfo
